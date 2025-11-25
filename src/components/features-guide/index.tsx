@@ -6,17 +6,17 @@ const features_guide: IFeature[] = [
   {
     image: "./images/feature.jpg",
     title: " چگونه با کمک ساخت تصاویر مشابه ، تصاویر با کیفیتی تولید کنیم ؟",
-    gradient: "bg-linear-to-tl from-black t-[#FF6482]"
+    gradient: "bg-linear-to-bl from-black to-[#805A20]"
   },
   {
     image: "./images/feature.jpg",
     title: " چگونه با کمک ساخت تصاویر مشابه ، تصاویر با کیفیتی تولید کنیم ؟",
-    gradient: "bg-linear-to-b from-[#6D4880] via-[#803241] to-[#805A20]"
+    gradient: "bg-linear-to-r from-[#803241] via-[#6D4880] to-[#805A20]"
   },
   {
     image: "./images/feature.jpg",
     title: " چگونه با کمک ساخت تصاویر مشابه ، تصاویر با کیفیتی تولید کنیم ؟",
-    gradient: "bg-linear-to-tr from-black t-[#FFB340]"
+    gradient: "bg-linear-to-br from-black to-[#803241]"
   },
 ];
 
